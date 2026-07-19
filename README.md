@@ -1,7 +1,3 @@
-Aquí tienes un README.md estructurado de forma profesional, diseñado específicamente para que cualquier persona (o tú mismo en el futuro) entienda el alcance y la estructura de tu proyecto.
-
-Puedes copiar esto directamente en un archivo llamado README.md dentro de tu carpeta raíz.
-
 DanielaNails | Landing Page Profesional
 Esta es la página web oficial de DanielaNails, diseñada para ofrecer una experiencia visual elegante y centrada en el usuario, destacando los servicios de manicura, el cuidado de uñas y la identidad de marca del estudio.
 
