@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DanielaNails | El Arte del Cuidado de tus Manos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!--===== HEADER =====-->
+    <header id="header" class="header">
+        <div class="header-container">
+            <div class="header-logo">
+                <!-- Se agregó un alt descriptivo para accesibilidad -->
+                <img src="../img/DanielaNails-logo.jpg" alt="Logotipo de DanielaNails">
+            </div>
+            
+            <!-- La navegación ahora incluye etiquetas de enlace <a> reales -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#tipos-de-unas">Nuestros servicios</a></li>
+                    <li><a href="#tipos-de-unas">Tipos de uñas</a></li>
+                    <li><a href="#ubicacion">Dónde ubicarnos</a></li>
+                    <li><a href="#contactos">Contactos</a></li>
+                    <li><a href="#redes">Redes sociales</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-options">
+                <!-- Los iconos con los que el usuario interactúa deben ser botones o enlaces -->
+                <button class="btn-search" aria-label="Buscar en el sitio">
+                    <img src="../img/icon-buscar.jpg" alt="Icono de búsqueda">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!--===== CONTENIDO PRINCIPAL =====-->
+    <!-- Se reemplazó el div general por la etiqueta semántica <main> -->
+    <main id="general" class="main-content">
+        <div class="general-container">
+
+            <!-- Se corrigió el error tipográfico en la clase (bacground a background) -->
+            <div class="background-carousel" aria-hidden="true">
+                <div class="bg1"></div>
+                <div class="bg2"></div>
+                <div class="bg3"></div>
+                <div class="bg4"></div>
+                <div class="bg5"></div>
+                <div class="bg6"></div>
+            </div>
+
+            <!-- Se corrigió general-info-container -->
+            <div class="general-info">
+                <div class="general-info-container">
+
+                    <!-- Uso de <section> y <h2> en lugar de divs con <hr> y <span> -->
+                    <section id="quienes-somos" class="info-section">
+                        <h2 class="section-title">¿Quiénes somos?</h2>
+                        <p>En DanielaNails, nuestra pasión es transformar el cuidado de tus manos y pies en una experiencia de bienestar y estilo único. Desde nuestros inicios, hemos tenido un compromiso inquebrantable: realzar la belleza natural de nuestros clientes a través de un servicio técnico impecable y una atención personalizada que nos distingue.</p>
+                    </section>
+
+                    <section id="nuestra-filosofia" class="info-section">
+                        <h2 class="section-title">Nuestra filosofía</h2>
+                        <p class="section-intro">Nuestra filosofía se basa en tres pilares fundamentales:</p>
+                        
+                        <!-- Uso de <article> para agrupar conceptos independientes -->
+                        <div class="philosophy-grid">
+                            <article class="philosophy-item">
+                                <h3 class="item-title">Calidad y vanguardia</h3>
+                                <p>Nos mantenemos a la vanguardia de las últimas tendencias en el mundo del nail art y el cuidado de uñas. Utilizamos productos de alta gama y técnicas de aplicación de última generación que garantizan no solo un acabado espectacular, sino también la salud y resistencia de tus uñas.</p>
+                            </article>
+
+                            <article class="philosophy-item">
+                                <h3 class="item-title">Pasión por el detalle</h3>
+                                <p>Sabemos que la belleza reside en los detalles. Por eso, en DanielaNails, cada servicio es ejecutado con precisión milimétrica y dedicación. Nuestro objetivo es que, al salir de nuestro estudio, te sientas más confiada, empoderada y satisfecha con el resultado obtenido.</p>
+                            </article>
+
+                            <article class="philosophy-item">
+                                <h3 class="item-title">Experiencia y bienestar</h3>
+                                <p>Más que un servicio de estética, queremos ofrecerte un espacio de desconexión. Queremos que DanielaNails sea ese lugar donde te consientas, donde el ambiente relajante y nuestra atención cercana te permitan disfrutar de un momento dedicado exclusivamente para ti.</p>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section id="tipos-de-unas" class="info-section">
+                        <div class="contenedor-tipos-de-unas" aria-hidden="true">
+                            <div class="bg1"></div>
+                            <div class="bg2"></div>
+                            <div class="bg3"></div>
+                            <div class="bg4"></div>
+                            <div class="bg5"></div>
+                            <div class="bg6"></div>
+                        </div>
+                        
+                        <div class="unas-info">
+                            <h2 class="section-title">Tipos de uñas</h2>
+                            <p class="section-intro">En DanielaNails, entendemos que las manos son la carta de presentación más importante de una persona. Nuestro compromiso no es solo aplicar color, sino ofrecer una experiencia integral de cuidado, higiene y diseño artístico. Nos enfocamos en resaltar la personalidad de cada cliente, fusionando técnicas de vanguardia con un trato humano excepcional.</p>
+
+                           <div class="services-list">
+                                <!-- 1. SOFT GEL -->
+                                <article class="service-item">
+                                    <div class="service-text">
+                                        <h3 class="service-name">Soft Gel</h3>
+                                        <p class="service-desc">La vanguardia en extensiones: ligereza y flexibilidad natural.</p>
+                                        <div class="service-details">
+                                            <h4 class="details-title">Detalles:</h4>
+                                            <p>Empleamos tips de gel sólido que se fusionan con la uña natural. Es el sistema más rápido, cómodo y menos invasivo, logrando una extensión perfecta que protege tu uña original.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-carousel">
+                                        <img src="../img/uñas-6.jpg" alt="Soft Gel 1" class="carousel-img">
+                                        <img src="../img/uñas-5.jpg" alt="Soft Gel 2" class="carousel-img">
+                                        <img src="../img/uñas-4.jpg" alt="Soft Gel 3" class="carousel-img">
+                                    </div>
+                                </article>
+
+                                <!-- 2. ACRÍLICAS -->
+                                <article class="service-item">
+                                    <div class="service-text">
+                                        <h3 class="service-name">Uñas Acrílicas</h3>
+                                        <p class="service-desc">Estructura esculpida para máxima resistencia y durabilidad.</p>
+                                        <div class="service-details">
+                                            <h4 class="details-title">Detalles:</h4>
+                                            <p>La técnica tradicional y más resistente. Ideal para transformar uñas cortas o mordidas en lienzos largos y estilizados, soportando el ritmo de un estilo de vida exigente.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-carousel">
+                                        <img src="../img/semigel-referencia-4.jpg" alt="Acrílica 1" class="carousel-img">
+                                        <img src="../img/pies-12.jpg" alt="Acrílica 2" class="carousel-img">
+                                        <img src="../img/softgel-referencia-10.jpg" alt="Acrílica 3" class="carousel-img">
+                                    </div>
+                                </article>
+
+                                <!-- 3. SEMIPERMANENTE -->
+                                <article class="service-item">
+                                    <div class="service-text">
+                                        <h3 class="service-name">Esmaltado Semipermanente</h3>
+                                        <p class="service-desc">Color vibrante que sigue tu ritmo sin perder el brillo.</p>
+                                        <div class="service-details">
+                                            <h4 class="details-title">Detalles:</h4>
+                                            <p>Ideal para lucir sobre tu uña natural. Se cura con tecnología LED para un secado instantáneo, garantizando hasta 3 semanas de un acabado impecable y a prueba de rayones.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-carousel">
+                                        <img src="../img/softgel-referencia-8.jpg" alt="Semipermanente 1" class="carousel-img">
+                                        <img src="../img/softgel-referencia-11.jpg" alt="Semipermanente 2" class="carousel-img">
+                                        <img src="../img/semigel-referencia-7.jpg" alt="Semipermanente 3" class="carousel-img">
+                                    </div>
+                                </article>
+
+                                <!-- 4. BUILDER GEL (GEL CONSTRUCTOR) -->
+                                <article class="service-item">
+                                    <div class="service-text">
+                                        <h3 class="service-name">Builder Gel</h3>
+                                        <p class="service-desc">Refuerzo y arquitectura pura para tus uñas naturales.</p>
+                                        <div class="service-details">
+                                            <h4 class="details-title">Detalles:</h4>
+                                            <p>También conocido como gel de construcción. Excelente para nivelar uñas irregulares, dar grosor protector o crear extensiones sin el olor fuerte del monómero. Fuerte pero flexible.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-carousel">
+                                        <img src="../img/uñas-6.jpg" alt="Builder Gel 1" class="carousel-img">
+                                        <img src="../img/uñas-4.jpg" alt="Builder Gel 2" class="carousel-img">
+                                        <img src="../img/uñas-3.jpg" alt="Builder Gel 3" class="carousel-img">
+                                    </div>
+                                </article>
+
+                                <!-- 5. POLYGEL -->
+                                <article class="service-item">
+                                    <div class="service-text">
+                                        <h3 class="service-name">Polygel</h3>
+                                        <p class="service-desc">Lo mejor de dos mundos: la fuerza del acrílico y la flexibilidad del gel.</p>
+                                        <div class="service-details">
+                                            <h4 class="details-title">Detalles:</h4>
+                                            <p>Una fórmula híbrida de última generación. Es más ligero que el acrílico pero más resistente que el gel tradicional. No tiene olores fuertes y deja un acabado suave y ultra natural.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-carousel">
+                                        <img src="../img/uñas-2.jpg" alt="Polygel 1" class="carousel-img">
+                                        <img src="../img/uñas-1.jpg" alt="Polygel 2" class="carousel-img">
+                                        <img src="../img/pies-15.jpg" alt="Polygel 3" class="carousel-img">
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- ===== NUEVA SECCIÓN DE REDES SOCIALES ===== -->
+                            <section id="contactos" class="social-section">
+                                <h2 class="section-title">Agenda tu cita</h2>
+                                <p class="section-intro">Descubre nuestros últimos diseños y reserva tu espacio con nosotros.</p>
+                                
+                                <div class="social-links">
+                                    <!-- Enlace directo a WhatsApp con mensaje predeterminado -->
+                                    <a href="https://wa.me/573218858514?text=Hola%20DanielaNails,%20quiero%20agendar%20una%20cita" target="_blank" class="social-btn whatsapp">
+                                        <span class="social-text">WhatsApp</span>
+                                        <span class="social-handle">+57 321 885 8514</span>
+                                    </a>
+                                    
+                                    <!-- Enlace a Instagram -->
+                                    <a href="https://instagram.com/danielavizcaino.nails" target="_blank" class="social-btn instagram">
+                                        <span class="social-text">Instagram</span>
+                                        <span class="social-handle">@danielavizcaino.nails</span>
+                                    </a>
+
+                                    <!-- Enlace a TikTok -->
+                                    <a href="https://tiktok.com/@accesoriosdanni" target="_blank" class="social-btn tiktok">
+                                        <span class="social-text">TikTok</span>
+                                        <span class="social-handle">@accesoriosdanni</span>
+                                    </a>
+                                </div>
+                            </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!--===== FOOTER =====-->
+    <footer id="footer" class="footer">
+        <div class="footer-container">
+            <div class="copyright">
+                <!-- Se utiliza la entidad HTML &copy; para el símbolo de copyright -->
+                <p>&copy; 2026 DanielaNails. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="../js/app.js"></script>
+</body>
+</html>
